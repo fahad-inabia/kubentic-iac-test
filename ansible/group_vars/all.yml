@@ -1,0 +1,5 @@
+---
+kubernetes_version: "1.27.4"
+containerd_version: "1.7.13"
+cni_plugins_version: "v1.4.0"
+pod_network_cidr: "10.244.0.0/16"

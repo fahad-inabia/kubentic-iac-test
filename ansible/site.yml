@@ -1,0 +1,6 @@
+---
+- name: Prepare kubeadm nodes for the staging cluster
+  hosts: k8s_nodes
+  become: true
+  roles:
+    - kubeadm
